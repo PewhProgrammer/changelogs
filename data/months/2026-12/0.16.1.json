@@ -1,0 +1,32 @@
+{
+  "version": "0.16.1",
+  "date": "2026-12-17",
+  "title": "Visual verification of scanned financial documents",
+  "repo": "rocky-agent",
+  "summary": "Scanned document fields are now verified against the original PDF pages using visual reading, preventing OCR-only errors.",
+  "tags": [
+    "improved",
+    "fixed"
+  ],
+  "sections": [
+    {
+      "heading": "Improved",
+      "items": [
+        "Scanned financial documents are now verified visually by reading the original PDF pages with Bedrock models"
+      ]
+    },
+    {
+      "heading": "Fixed",
+      "items": [
+        "Only literal field values that both visual readers agree on are released; OCR-only results are withheld",
+        "Invalid or truncated responses prevent partial tool execution"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Commit 42c73da",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/42c73da25190b3d0127253bb8afe0b24007190f3"
+    }
+  ]
+}
