@@ -1,0 +1,36 @@
+{
+  "version": "0.16.0",
+  "date": "2026-12-16",
+  "title": "Mobile dashboard and service worker fixes",
+  "repo": "kaizen.pewh",
+  "summary": "The dashboard is now responsive on phones, with stacked widgets and mobile-friendly layouts. Fixed service worker issues that broke login and OAuth callbacks.",
+  "tags": [
+    "new",
+    "fixed"
+  ],
+  "sections": [
+    {
+      "heading": "New",
+      "items": [
+        "Dashboard is now fully responsive on phones with stacked widgets, top toolbar, and safe area inset support"
+      ]
+    },
+    {
+      "heading": "Fixed",
+      "items": [
+        "Service worker no longer hijacks login and OAuth callback pages",
+        "Service worker script can now be updated for browsers with cached versions"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Commit 0d9b86c",
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/0d9b86c4dcc00fe0f8bd438f02ab6b7693740787"
+    },
+    {
+      "label": "Commit c2fa3c3",
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/c2fa3c348384901bea26f85e48ad7df945fbfb90"
+    }
+  ]
+}
