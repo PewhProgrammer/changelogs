@@ -1,0 +1,66 @@
+{
+  "version": "0.18.0",
+  "date": "2026-12-23",
+  "title": "Rocky gains memory, spending limits, and security hardening",
+  "repo": "rocky-agent",
+  "summary": "Rocky now remembers people across threads, enforces daily spending limits on API calls, and closes security gaps that could let unauthorized access.",
+  "tags": [
+    "new",
+    "improved",
+    "fixed"
+  ],
+  "sections": [
+    {
+      "heading": "New",
+      "items": [
+        "Rocky remembers each person across threads with per-user notes loaded at the start of conversations",
+        "Daily spending limit on paid model calls prevents overages; Rocky reacts to messages when the limit is reached",
+        "Reading preferences are now used to weight topics in the tech reads digest"
+      ]
+    },
+    {
+      "heading": "Improved",
+      "items": [
+        "Classified document uploads now use Bedrock instead of Groq",
+        "Deploy process uses a limited role with short-lived credentials instead of admin access keys",
+        "MFA sign-in required for deploys and admin access"
+      ]
+    },
+    {
+      "heading": "Fixed",
+      "items": [
+        "Security: closed gaps in access control, job scheduling, and worker permissions",
+        "Security: private data is no longer logged (tokens, errors, filter changes)",
+        "Security: memory learn only processes the user's own messages, not fetched content",
+        "Memory now keeps lists separate: a number-only note hits only the note Thinh saw",
+        "Gmail filter changes now require confirmation before applying"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Remember Thinh across threads",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/1c498003bb8d76388e9363dfa543530c07403de8"
+    },
+    {
+      "label": "Security hardening",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/d331a3c3eb1ccc7031c64b6f2216fb55c103db37"
+    },
+    {
+      "label": "Daily spending limit",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/5661e2a098bda793b6bd5bec0a3f7d7903695ed6"
+    },
+    {
+      "label": "Limited deploy role",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/5e491473adbbdcf9d7f3eda666295b8899a126b8"
+    },
+    {
+      "label": "Bedrock classification",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/cb5e2600948531fe22c07db257b222bddd29aa04"
+    },
+    {
+      "label": "Reading preferences in digest",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/f423863b8f21fd7a5ecddb1b1a6156d5cd0959df"
+    }
+  ]
+}
