@@ -1,0 +1,58 @@
+{
+  "version": "0.17.0",
+  "date": "2026-12-23",
+  "title": "Dashboard refinements and office expansion",
+  "repo": "kaizen.pewh",
+  "summary": "Categories now open as full pages with responsive layouts, the cozy office gained a lit bedroom scene, and performance improvements.",
+  "tags": [
+    "new",
+    "improved",
+    "fixed"
+  ],
+  "sections": [
+    {
+      "heading": "New",
+      "items": [
+        "Categories (Goals, Running, Movies, Vacations) open as full-page overlays with side panels for details and forms",
+        "One lit room in the cozy office with new stretching poses for characters"
+      ]
+    },
+    {
+      "heading": "Improved",
+      "items": [
+        "Responsive mobile-first design for category pages",
+        "Performance optimizations and webp image conversion",
+        "Service worker deployment improvements for faster updates"
+      ]
+    },
+    {
+      "heading": "Fixed",
+      "items": [
+        "Layout and accessibility errors throughout the dashboard",
+        "Branding updated with new Square Sum logo and icons"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Open categories as full pages",
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/c2d862c8fd4e922eb884f616052012bfac6612a1"
+    },
+    {
+      "label": "Service worker deployment",
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/f50d2f362b8fe6c495ae5356a84764cc434f5e8a"
+    },
+    {
+      "label": "Speed improvements and fixes",
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/a2cf7f84a16430cc3cd318f262903e4f7df9cfab"
+    },
+    {
+      "label": "Cozy office expansion",
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/48848bda3916cd4262da8177786da3abc8d459e8"
+    },
+    {
+      "label": "Branding update",
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/4d9d2a538417157a97762efd4dd9dd2a36be0db9"
+    }
+  ]
+}
