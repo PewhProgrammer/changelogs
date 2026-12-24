@@ -1,0 +1,55 @@
+{
+  "version": "0.19.0",
+  "date": "2026-12-24",
+  "title": "Self-service model updates and job health",
+  "repo": "rocky-agent",
+  "summary": "Rocky handles model retirements, reads threads without mentions, monitors job health, and deploys on merge.",
+  "tags": [
+    "new",
+    "improved",
+    "fixed"
+  ],
+  "sections": [
+    {
+      "heading": "New",
+      "items": [
+        "Send `@Rocky update your models` from Slack to replace retiring Bedrock models, test the change and open a pull request",
+        "Answer messages in a thread without an `@mention` when Rocky was the last to speak",
+        "Learn from links saved in `#ideas` to influence the Tech Reads digest",
+        "Post tenant statements with verified figures from documents and emails",
+        "Monitor scheduled jobs and notify when one keeps failing",
+        "Deploy live when a pull request is merged, not on every commit"
+      ]
+    },
+    {
+      "heading": "Improved",
+      "items": [
+        "Lint and type checks run in seconds instead of 6 minutes via TypeScript type checking",
+        "Separate the reply builder from Slack-specific concerns for reuse",
+        "Show action records with one footer line instead of a full block",
+        "Search documents by title, keywords, summary and content with umlaut folding"
+      ]
+    },
+    {
+      "heading": "Fixed",
+      "items": [
+        "Refuse file names that hide a change and files that replace an import during deploys",
+        "Refuse tenant statements with missing costs, gaps, estimates or incomplete heating periods",
+        "Never leave out tenant prepayments or offer an incomplete statement",
+        "Keep search and silent replies working in direct messages",
+        "Keep line breaks in filter changes shown on cards",
+        "Look in every document and email before calling something missing",
+        "Mark unsourced amounts instead of removing them"
+      ]
+    }
+  ],
+  "links": [
+    { "label": "Commit 6ca5216", "url": "https://github.com/PewhProgrammer/rocky-agent/commit/6ca5216e0a00ae813aeae05a809cccf07cb6c013" },
+    { "label": "Commit 00ef74e", "url": "https://github.com/PewhProgrammer/rocky-agent/commit/00ef74edd53a7a036ed23a7a97e53dd62b202b3e" },
+    { "label": "Commit a9aa1bd", "url": "https://github.com/PewhProgrammer/rocky-agent/commit/a9aa1bde9690068525ba70004edc1f8542da70b2" },
+    { "label": "Commit ca7d892", "url": "https://github.com/PewhProgrammer/rocky-agent/commit/ca7d89214866aa44cf42198255bb97da8229501d" },
+    { "label": "Commit 90b7505", "url": "https://github.com/PewhProgrammer/rocky-agent/commit/90b75056bbbbc294a10a54c2f27242e46e8597e9" },
+    { "label": "Commit c2fb144", "url": "https://github.com/PewhProgrammer/rocky-agent/commit/c2fb144fcf18c82df18798a0dba60c6db04ccdf0" },
+    { "label": "Commit fb5c735", "url": "https://github.com/PewhProgrammer/rocky-agent/commit/fb5c735e77230a5442460131a6125deb01a536e5" }
+  ]
+}
