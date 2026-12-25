@@ -2,7 +2,7 @@
   "version": "0.2.0",
   "date": "2026-07-23",
   "title": "Cozy office embedded in the dashboard",
-  "repo": "plain-personal",
+  "repo": "kaizen.pewh",
   "summary": "The cozy office scene now lives inside the dashboard as a route instead of being a separate page.",
   "tags": ["new", "improved"],
   "image": "assets/0.2.0-cozy-office.png",
@@ -25,15 +25,15 @@
   "links": [
     {
       "label": "Commit dc7ebb3",
-      "url": "https://github.com/PewhProgrammer/plain-personal/commit/dc7ebb390fa3ab0ad1868e40e3b44adb95712d3f"
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/dc7ebb390fa3ab0ad1868e40e3b44adb95712d3f"
     },
     {
       "label": "Commit f3e7b22",
-      "url": "https://github.com/PewhProgrammer/plain-personal/commit/f3e7b227ac33b733d83e148286dcd6ff042b6d10"
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/f3e7b227ac33b733d83e148286dcd6ff042b6d10"
     },
     {
       "label": "Commit 9aed3b5",
-      "url": "https://github.com/PewhProgrammer/plain-personal/commit/9aed3b50ad8f05b313046ca12bb193226b547ede"
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/9aed3b50ad8f05b313046ca12bb193226b547ede"
     }
   ]
 }
