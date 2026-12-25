@@ -75,7 +75,7 @@ jobs:
         with:
           github_token: ${{ github.token }}
           use_bedrock: "true"
-          show_full_output: "true"
+          show_full_output: "false"
           claude_args: |
             --max-turns 40
             --allowed-tools "Bash,Read,Write,Edit,Glob,Grep"
