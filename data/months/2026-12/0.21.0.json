@@ -1,0 +1,56 @@
+{
+  "version": "0.21.0",
+  "date": "2026-12-25",
+  "title": "Telegram support and improved memory handling",
+  "repo": "rocky-agent",
+  "summary": "Rocky is now reachable on Telegram with the same knowledge and memory as Slack. Improved how notes are saved from multi-line messages and better error reporting in various scenarios.",
+  "tags": [
+    "new",
+    "improved",
+    "fixed"
+  ],
+  "sections": [
+    {
+      "heading": "New",
+      "items": [
+        "Reach Rocky on Telegram with the same memory as Slack",
+        "Telegram commands can be requested in normal words instead of using slash commands",
+        "Documents answers from emails redirect to Slack and explain why on Telegram"
+      ]
+    },
+    {
+      "heading": "Improved",
+      "items": [
+        "Multi-line messages now show a save card before saving notes without confirmation",
+        "Clearer instructions for memory corrections, forgetting, and responding to ambiguous queries",
+        "Better reporting when nothing is saved or when answers come from elsewhere"
+      ]
+    },
+    {
+      "heading": "Fixed",
+      "items": [
+        "Pasted text is never learned from, regardless of formatting",
+        "Accurate memory handling for corrections and habit tracking",
+        "More accurate claim checking to prevent false positives in memory and AWS reporting"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Commit b4e0da4",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/b4e0da494dcaf76cbf69bc04e98fadb53cc8119d"
+    },
+    {
+      "label": "Commit 8aa412b",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/8aa412bda21ad421b33e4b3056ad8c0c279df0e2"
+    },
+    {
+      "label": "Commit 5b1c006",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/5b1c006e424f7b3e593ba9d8d1fe08fa0d0b92e9"
+    },
+    {
+      "label": "Commit 32852c6",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/32852c6544edf7f8450de145c6fb1c34928c5e0f"
+    }
+  ]
+}
