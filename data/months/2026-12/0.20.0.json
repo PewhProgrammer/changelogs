@@ -1,0 +1,36 @@
+{
+  "version": "0.20.0",
+  "date": "2026-12-25",
+  "title": "Data caching and instant category switching",
+  "repo": "kaizen.pewh",
+  "summary": "Category pages now load from cached data stored on the device and refresh in the background, making page switches nearly instant.",
+  "tags": [
+    "new",
+    "improved"
+  ],
+  "sections": [
+    {
+      "heading": "New",
+      "items": [
+        "Category pages keep data in device cache and load instantly, refreshing in the background"
+      ]
+    },
+    {
+      "heading": "Improved",
+      "items": [
+        "Category switching is now instant without fade animation (20 ms instead of 430 ms)",
+        "Service preloads other pages in the background when the app is idle"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Commit 2d9b1ab",
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/2d9b1abb5313868ea47760c935b348752d558a5e"
+    },
+    {
+      "label": "Commit 46aefb4",
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/46aefb4fbac3a0f4a717e17e028b35645f85922e"
+    }
+  ]
+}
