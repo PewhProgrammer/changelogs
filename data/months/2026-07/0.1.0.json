@@ -2,7 +2,7 @@
   "version": "0.1.0",
   "date": "2026-07-17",
   "title": "Events timeline, running journal and vacation calendar",
-  "repo": "plain-personal",
+  "repo": "kaizen.pewh",
   "summary": "First release of the personal dashboard: a timeline of life events, a running journal fed by Garmin data, and a vacation calendar.",
   "tags": ["new"],
   "sections": [
@@ -19,7 +19,7 @@
   "links": [
     {
       "label": "Commit de515f7",
-      "url": "https://github.com/PewhProgrammer/plain-personal/commit/de515f75a0e46c34bfb8abb2ca0a3083d5a027c0"
+      "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/de515f75a0e46c34bfb8abb2ca0a3083d5a027c0"
     }
   ]
 }

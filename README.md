@@ -29,7 +29,7 @@ One file per version, named `<version>.json`, filed under the month folder match
   "version": "0.3.0",
   "date": "2026-07-24",
   "title": "Personal records from Garmin lap splits",
-  "repo": "plain-personal",
+  "repo": "kaizen.pewh",
   "summary": "Race efforts embedded inside longer runs now count as personal records.",
   "tags": ["new", "fixed"],
   "image": "assets/0.3.0-screenshot.png",

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is the changelog for my personal projects. If you are reading this, you have most likely just committed and pushed work in another repository (plain-personal, rocky-agent, or a future one) and now need to record what shipped. Your job here: add exactly one entry, validate it, push it.
+This repository is the changelog for my personal projects. If you are reading this, you have most likely just committed and pushed work in another repository (kaizen.pewh, rocky-agent, or a future one) and now need to record what shipped. Your job here: add exactly one entry, validate it, push it.
 
 ## The Short Version
 
@@ -37,7 +37,7 @@ Example:
   "version": "0.5.0",
   "date": "2026-08-02",
   "title": "Weather aware run planning",
-  "repo": "plain-personal",
+  "repo": "kaizen.pewh",
   "summary": "The runs page suggests time slots based on the forecast.",
   "tags": ["new", "fixed"],
   "image": "assets/0.5.0-run-planner.jpg",
@@ -46,7 +46,7 @@ Example:
     { "heading": "Fixed", "items": ["Timezone drift no longer shifts runs logged after 23:00"] }
   ],
   "links": [
-    { "label": "Commit abc1234", "url": "https://github.com/PewhProgrammer/plain-personal/commit/<full sha>" }
+    { "label": "Commit abc1234", "url": "https://github.com/PewhProgrammer/kaizen.pewh/commit/<full sha>" }
   ]
 }
 ```
@@ -79,7 +79,7 @@ node scripts/build.mjs && python3 -m http.server 8000 -d site
 
 - Commit only files under `data/`.
 - A branch plus PR to `main` is the default; a direct commit to `main` is acceptable for a single clean entry if you have push access.
-- Commit message in the style of `feat: add 0.5.0 entry for plain-personal run planner`.
+- Commit message in the style of `feat: add 0.5.0 entry for kaizen.pewh run planner`.
 
 ## Do Not
 
