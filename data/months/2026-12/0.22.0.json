@@ -1,0 +1,60 @@
+{
+  "version": "0.22.0",
+  "date": "2026-12-26",
+  "title": "Better error tracking and habit learning",
+  "repo": "rocky-agent",
+  "summary": "Rocky now tracks and reports repeated failures, learns ways of working from corrections, and extends AWS credential retention to 24 hours. Improved error messages in reports and better memory handling.",
+  "tags": [
+    "new",
+    "improved",
+    "fixed"
+  ],
+  "sections": [
+    {
+      "heading": "New",
+      "items": [
+        "Weekly failure notice about recurring problems with their frequency and reason",
+        "Track which tools were used in corrected replies for better learning",
+        "AWS credentials are retained for 24 hours instead of 1 hour"
+      ]
+    },
+    {
+      "heading": "Improved",
+      "items": [
+        "Report shows what failed with details on when, what tool, and why",
+        "Rocky learns ways of working from user corrections to habits",
+        "Better error reporting for Google and Slack API failures"
+      ]
+    },
+    {
+      "heading": "Fixed",
+      "items": [
+        "Skip web pages that are gone or unreadable during processing",
+        "Keep stored habits out of learning while they are disabled",
+        "Corrections to ambiguous queries are now saved with the right context"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Commit a31a036",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/a31a0361dbfe0722368ce86ac779ada290da5d9d"
+    },
+    {
+      "label": "Commit 822d87c",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/822d87c641742308b5830685f1fa9f358d431190"
+    },
+    {
+      "label": "Commit cd31339",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/cd31339d9043d1d9c0bee4b74474a32cf0fdf145"
+    },
+    {
+      "label": "Commit 8cb0c3c",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/8cb0c3cecbc0564258c95d73fd30cef0381b6508"
+    },
+    {
+      "label": "Commit 256729b",
+      "url": "https://github.com/PewhProgrammer/rocky-agent/commit/256729bfcc3cbe6d92fd23bf4bb2dc5f393ff1b1"
+    }
+  ]
+}
